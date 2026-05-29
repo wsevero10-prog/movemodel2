@@ -15,4 +15,4 @@
         Vector3 movimento = new Vector3(horizontal, 0, vertical);
 
         transform.Translate(movimento * velocidade * Time.deltaTime, Space.World);
--Faz com que o modelo ande sem deslizar para as direções que a tecla indicar. O Space.World 
+-Faz com que o modelo ande sem deslizar para as direções que a tecla indicar.  
